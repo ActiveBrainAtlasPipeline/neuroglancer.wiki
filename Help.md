@@ -4,7 +4,7 @@
    
 ##### x,y,z coordinates
 1. Cycling through x,y,z coordinates with the cursor. The x,y,z (section) coordinates are displayed in the top left of the screen.
-You can place your cursor within the white are of each number and scroll through the min to max numbers. If there
+You can place your cursor within the white area of each number and scroll through the min to max numbers. If there
    is only one layer, the vertical strip representing the min and max coordinates will be a solitary strip. Adding
    more layers will give the strip additional levels which might be of different min and maxes, depending on the layers.
    The scale measurement is also displayed next to each x,y,z coordinate.
@@ -13,30 +13,30 @@ You can place your cursor within the white are of each number and scroll through
 1. Layers can define a view for channels, an atlas, shell or annotation layers. To adjust a setting of a view, you need to first select it. This is accomplished by using the mouse and clicking inside one of the rectangular boxes near the top left of the screen. If you click on the 'X' within the box, the layer will be hidden. To unhide the layer, simply reclick the 'X'. 
 1. To completely remove a layer, do control click within the rectangular box. Once you do this, the layer is gone and if you want it back, 
 you'll need to add the layer back.
-1. To create a new layer for an image channel, or for the atlas, or for the shell. Follow these instructions:
+1. To create a new layer for an image channel, or for the atlas, or for the shell, follow these instructions:
     1. Image channel - Click the plus sign next to the right of the rectangular boxes.
     1. This will show the source matrix on the right. 
     1. Look for the 'precomputed://' text box
     1. In that text box type: `https://activebrainatlas.ucsd.edu/data/DKXX/neuroglancer_data/C1`
     1. Subsitutue 'DKXX' for the brain you want and also substitute 'C1' for the channel you want, e.g., C1 or C2 or C3
     1. With your cursor at the end of that data url you just typed above, hit enter twice. This will pull up that channel. If you don't see anything, it may be because the layer is too dark or it is out of zoom.
-1. To create a new annotation layer, folow these instruction: 
-    1. Hold control down and click on the plus sign. This creates a local annotation layer where you can add points, ellipsis, lines or boxes.
+1. To create a new annotation layer, follow these instruction: 
+    1. Hold control down and click on the plus sign. This creates a local annotation layer where you can add points, ellipsoids, lines or boxes.
     1. Give the layer a meaningful name by clicking in the text box where it says 'annotation'. Type in a name and hit enter.
     1. To start adding points, the 'Annotation' tab should be highlighted on the right side of the page.
-    1. Choose a color from the yellow color selector box
+    1. Choose a color from the yellow color selector box.
     1. Choose an annotation type, point, bounding box, ellipsoid.
     1. Once you have selected a color and an annotation type, just hold the control key and click anywhere on one of the quadrants
     1. The x,x,z coordinates will show up in the box on the right side of the page.
-    1. If you make a mistake, hove over the x,y,z coordinates and select the trash bin. This will delete that point.
+    1. If you make a mistake, hover over the x,y,z coordinates and select the trash bin. This will delete that point.
     1. To add a description to the point, go to the lower right side box and type in a description where it says 'Description'.
     You don't need to hit enter, simply move your mouse off that text input box. The description will appear below the x,y,z
        coordinates in the upper left side box.
     1. If you make lots of annotations, you might not see the new ones as they are added to the bottom. Simply expand
-    the width of the box by hovering over the edge of the box (adjacent to the horizonatal quadrant)
+    the width of the box by hovering over the edge of the box (adjacent to the horizontal quadrant)
     1. If you want to change the size of the points, go to the 'Rendering' tab located near the top right. Move
     the slider bar to adjust the size. This will apply to all points in that layer. By making the points
-       different colors and adjusting the size, you can make the different sets of points more obvious.
+       different colors and adjusting the size, you can make the different sets of points different and easier to distinguish.
     1. To create the COM layer, follow the above instructions. Make sure the name you type in the description box exactly
     matches a structure. 7n is different from 7N !
     1. For the COM layer, make sure you change the name of the layer to COM upper case.   
