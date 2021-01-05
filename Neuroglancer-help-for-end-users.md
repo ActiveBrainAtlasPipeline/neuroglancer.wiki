@@ -1,5 +1,7 @@
+### Help topics are arranged by location on the window, starting with the top left and moving clockwise around the screen.
 ### Top left
 #### Layers
+1. Layers can define a view channels, an atlas, shell or annotation layers. To adjust a setting of a view, you need to first select it. This is accomplished by using the mouse and clicking inside one of the rectangular boxes near the top left of the screen. If you click on the 'X' within the box, the layer will be hidden. 
 1. Layer controls
     1. Selecting and going to source, rendering, annotations
     1. Hiding - toggling view
