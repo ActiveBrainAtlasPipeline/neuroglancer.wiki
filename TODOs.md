@@ -8,3 +8,4 @@
     1. Import that section data annotations into CVAT.
     1. Export that CVAT annotation data, rescale then import into Neuroglancer.
     1. Look at the output in Neuroglancer.
+1. Upgrade CVAT
