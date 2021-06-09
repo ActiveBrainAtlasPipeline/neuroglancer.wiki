@@ -9,3 +9,4 @@
     1. Export that CVAT annotation data, rescale then import into Neuroglancer.
     1. Look at the output in Neuroglancer.
 1. Upgrade CVAT
+1. Add link in Django that points to CVAT
