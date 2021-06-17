@@ -5,13 +5,13 @@
 1. Open up a database session either on the command line or in a database GUI. 
 1. Use this command:
 <pre>
-`insert into engine_labeledshape (frame, `group`, `type`, occluded, z_order, points, job_id, label_id) `
-`select `
-`LD.section as frame, 0 as `group`, 'points' as `type`, 0 as occluded, 0 as z_order, concat(LD.x/32,',',LD.y/32), 32 as job_id, elab.id as label_id`
-`from layer_data LD`
-`inner join engine_label elab on LD.layer=elab.name`
-`where LD.prep_id  = 'DK52'`
-`and LD.layer = 'Premotor'`
-`and elab.task_id  = 42`
+insert into engine_labeledshape (frame, `group`, `type`, occluded, z_order, points, job_id, label_id) 
+select
+LD.section as frame, 0 as `group`, 'points' as `type`, 0 as occluded, 0 as z_order, concat(LD.x/32,',',LD.y/32), 32 as job_id, elab.id as label_id
+from layer_data LD
+inner join engine_label elab on LD.layer=elab.name
+where LD.prep_id  = 'DK52'
+and LD.layer = 'Premotor'
+and elab.task_id  = 42
 `order by LD.section;`
 </pre>
