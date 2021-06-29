@@ -19,6 +19,7 @@
 * make atlas coordinate units be microns
    * Longer term: make coordinates conform to the Allen Atlas.
 * make brain coordinate units be micrones.
+* Process: origin -> center -> com
 
 # Brain coordinates
 1. Brain stack COMs are derived from Neuroglancer. For NTB brains, the resolution is 0.325 in the x and y directions and 20um in the z direction.
