@@ -19,13 +19,21 @@
 * make atlas coordinate units be microns
    * Longer term: make coordinates conform to the Allen Atlas.
 * make brain coordinate units be micrones.
-* Process: origin -> center -> com
+* Process: origin -> center -> com, com is the point that is saved in the database.
+* Fixing the database: multiply x and y by 10, multiply z by 20
+* Fixing Neuroglancer: translate from the transformed coordinates, which are in microns, to section/pixel coordinates.
+
+## Coordinte systems:
+* atlas coordinate system: in microns from center of brain.
+* stack coordinate system: in microns from top left, first section
+* Neuroglancer coordinate system: in pixels with a section, section number.
 
 # Brain coordinates
 1. Brain stack COMs are derived from Neuroglancer. For NTB brains, the resolution is 0.325 in the x and y directions and 20um in the z direction.
 1. We get the Atlas and the brain coordinates into 1um space to make a common reference.
     1. Use atlas_box_scales = [10, 10, 20]
     1. Use brain reference_scales of [0.325, 0.325, 20]
+
 1. With python we do:
 <pre>
         common_keys = atlas_centers.keys() & reference_centers.keys() # get common structures
