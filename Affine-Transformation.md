@@ -3,7 +3,7 @@
 1. Yuncong used a virtual 3D space with units in 10microns. For example, the data Yuncong derived for structure 3N_L is: [-165.58293065 -127.18518508  -38.94194041]
 1. That data gets transformed into the Atlas box space with:
 <pre>
- `center = atlas_box_center + center * atlas_raw_scale / atlas_box_scales`
+ center = atlas_box_center + center * atlas_raw_scale / atlas_box_scales
 </pre>
 1. Where:
     1. atlas_box_size=(1000, 1000, 300) # Arbitrary size of the box we are using
