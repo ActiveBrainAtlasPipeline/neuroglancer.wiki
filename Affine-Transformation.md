@@ -14,6 +14,12 @@
     1. atlas_box_center = atlas_box_size / 2 # The center of our "Atlas Box"
 1. resulting in: [-135.44472549 -108.49438786  -13.52838526] and this is placed in the database as the center of mass for the Atlas structure 3N_L
 1. All the remaining structure COMs are computed with the same procedure.
+
+# Goal
+* make atlas coordinate units be microns
+   * Longer term: make coordinates conform to the Allen Atlas.
+* make brain coordinate units be micrones.
+
 # Brain coordinates
 1. Brain stack COMs are derived from Neuroglancer. For NTB brains, the resolution is 0.325 in the x and y directions and 20um in the z direction.
 1. We get the Atlas and the brain coordinates into 1um space to make a common reference.
