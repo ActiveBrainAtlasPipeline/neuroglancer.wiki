@@ -26,7 +26,7 @@
 ## Coordinte systems:
 * atlas coordinate system: in microns from center of brain.
 * stack coordinate system: in microns from top left, first section
-* Neuroglancer coordinate system: in pixels with a section, section number.
+* Neuroglancer coordinate system: in pixels within a section, section number.
 
 # Brain coordinates
 1. Brain stack COMs are derived from Neuroglancer. For NTB brains, the resolution is 0.325 in the x and y directions and 20um in the z direction.
