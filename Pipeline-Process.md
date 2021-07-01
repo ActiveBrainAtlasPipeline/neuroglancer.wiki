@@ -8,7 +8,7 @@
     1. On basalis takes: 437m57.460s for 147 czi files.
     1. On muralis: 513m50.446s for 147 czi files.
     1. On ratto: 527m9.581s for 147 czi files.
-1. Run: `python create_tifs.py --animal DKXX --channel 1` 
+1. Run: `python create_tifs.py --animal DKXX --channel 1 --njobs <number_of_cores_to_use>` 
     1. This will read the sections view in the database. This can be run before the QC section
        below. Doing that will create some extra unused tifs, but that is not a problem.
     1. Create tif files for channel 1.
