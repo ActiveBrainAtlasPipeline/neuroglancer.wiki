@@ -2,7 +2,7 @@
 1. To install the software prerequisites, [look here.](README.md). Or just use the installed virtual environment on ratto, basalis and muralis: `source /usr/local/share/pipeline/bin/activate`
 1. Running any of these commands at high resolution, you will want to prefix each command with `nohup`
    and put a '&' at the end of the command. That will make it run in the background and you can log out.
-1. Run: `create_meta.py --animal DKXX`
+1. Run: `python create_meta.py --animal DKXX`
     1. This will scan each czi file.
     2. Extracts the tif meta information and inserts into the slide_czi_to_tif.
     1. On basalis takes: 437m57.460s for 147 czi files.
