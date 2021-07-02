@@ -14,6 +14,7 @@
     1. Create tif files for channel 1.
     1. Create png files for channel 1.
     1. Repeat process for the other 2 channels when ready.
+    1. Muralis 40 jobs.  This step is handled by java so parallelization is good.
 1. Run `tif2jp2.sh DKXX` in programming/pipeline_utility/registration. This script runs Matlab so you must have a license.
 1. Have someone confirm the status of each slide in: https://activebrainatlas.ucsd.edu/activebrainatlas/admin
     1. After logging in, go to the Slides link in the Brain category.
