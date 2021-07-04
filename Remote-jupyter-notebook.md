@@ -1,4 +1,5 @@
 # Using ssh to start a remote jupyter notebook session    
+1. Connect to the VPN with the VPN client
 1. `ssh -L 8001:localhost:8888 myusername@hostname.here.com`
 1. That will put you on muralis, then source that virtualenv
 1. `source /usr/local/share/pipeline/bin/activate`
