@@ -10,4 +10,4 @@
 1. Clean dot on 360 lower right - done
 1. Clean white arc on 438 upper right - done
 # 2nd pass
-1. 236 -done, 239 is off alignment
+1. 235copied 236 -done, 238 copied 239 -done is off alignment
