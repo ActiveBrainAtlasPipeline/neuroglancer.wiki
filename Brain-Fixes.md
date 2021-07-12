@@ -3,8 +3,10 @@
 ## deletion and padding
 1. Copy 012.tif to 011.tif - done on CH1
 1. Copy 442.tif to 443.tif - done on CH1
-copy 445.tif to 444.tif.- done on 225.tif copied to 224.tif - done
-1. 235 copied to 236 -done, 238 copied to 239 -done is off alignment
+copy 445.tif to 444.tif.- done on CH1
+1. 225.tif copied to 224.tif - done on CH1
+1. 235 copied to 236 -done on CH1
+1. 238 copied to 239 -done on CH1
 
 ## mask cleaning
 1. Alignment problem between 223 and 224, 223 is pretty awful, 
