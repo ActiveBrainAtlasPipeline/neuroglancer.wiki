@@ -3,7 +3,7 @@
 ## deletion 
 1. Delete 011.tif - done on CH1
 1. Delete 443.tif - done on CH1
-1. Delete 444.tif.- done on CH1
+1. Delete 444.tif - done on CH1
 1. Delete 224.tif - done on CH1
 1. Delete 236.tif -done on CH1
 1. Delete 239.tif -done on CH1
