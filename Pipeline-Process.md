@@ -76,3 +76,7 @@
     1. `python create_downsampling.py --animal DKXX --channel 3 --downsample false`
     1. View results in neuroglancer. Add the layer to the precompute with:
         https://activebrainatlas.ucsd.edu/data/DKXX/neuroglancer_data/C3
+1. To add masks to the mask training model do:
+    1. Add 8 bit normalized files from a brain with `for i in *.tif; do new=$(echo "DK62.$i"); cp -vi $i /net/birdstore/Active_Atlas_Data/data_root/brains_info/masks/normalized/$new; done`
+    1. Do the same with the thumbnail_masked dir
+    1. Run the src/masking/train-mask.py file to create a new model in: /net/birdstore/Active_Atlas_Data/data_root/brains_info/masks/mask.model.pth
