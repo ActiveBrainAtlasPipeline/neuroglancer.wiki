@@ -1,9 +1,10 @@
-# Neuroglancer
+# Tasks are set by priority with 1 being the highest and 5 being the lowest.
+## Neuroglancer
 1. End user usage - tasks that Beth uses on a day to day situation (1 priority)
-1. Programming - this is more involved and further down the road
-# Pipeline process (5 priority)
+1. Typescript programming - to add more functionality within Neuroglancer. This is more involved and further down the road
+## Pipeline process (5 priority)
 1. Going through DK61 and DK62 (1 priority)
-# Django
+## Django
 1. Study documentation and build your own standalone app that connects to active_atlas_development database. https://docs.djangoproject.com/en/3.2/intro/tutorial01/ (2 priority)
 1. Models and ORM (2 priority)
 1. Database and SQL tasks (2 priority)
