@@ -1,0 +1,11 @@
+# Neuroglancer
+    1. End user usage - tasks that Beth uses on a day to day situation (1 priority)
+    1. Programming - this is more involved and further down the road
+# Pipeline process (5 priority)
+    1. Going through DK61 and DK62 (1 priority)
+# Django
+    1. Study documentation and build your own standalone app that connects to active_atlas_development database. https://docs.djangoproject.com/en/3.2/intro/tutorial01/ (2 priority)
+    1. Models and ORM (2 priority)
+    1. Database and SQL tasks (2 priority)
+    1. REST (3 priority)
+    1. Celery (5 priority)
