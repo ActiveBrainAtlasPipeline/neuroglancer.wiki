@@ -3,7 +3,7 @@
 1. 226 needs fixing. Do this: 
     1. make a backup of CH1/full/226.tif
     1. get size of preceding image with: `identify 225.tif`
-    1. push tissue down the image with: `convert 226.tif -background black -gravity South -extent 33456x70403 226.out.tif`
+    1. push tissue down the image with: `convert 226.tif -background black -gravity South -extent 33456x70403 tiff64:226.out.tif`
     1. delete existing 226.tif in CH1/thumbnail/ and CH1/normalized and CH1/thumnail_cleaned and CH1/thumbnail_aligned
     1. create new thumbnail with `convert 226.out.tif -resize 3.125% -compress lzw ../thumbnail/226.tif`
     1. `rm CH1/full/226.out.tif`
