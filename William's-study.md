@@ -4,6 +4,7 @@
 1. Typescript programming - to add more functionality within Neuroglancer. This is more involved and further down the road
 ## Pipeline process (1 priority)
 1. Install Neuroglancer on your local machine. Github: https://github.com/ActiveBrainAtlasPipeline/neuroglancer
+1. Install nvm and npm. Look here: https://tecadmin.net/how-to-install-nvm-on-ubuntu-20-04/
 1. Going through DK61 and DK62 (1 priority)
 ## Django
 1. Study documentation and build your own standalone app that connects to active_atlas_development database. https://docs.djangoproject.com/en/3.2/intro/tutorial01/ (2 priority)
