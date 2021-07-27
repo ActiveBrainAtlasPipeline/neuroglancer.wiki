@@ -4,6 +4,8 @@
 1. Typescript programming - to add more functionality within Neuroglancer. This is more involved and further down the road
 ## Pipeline process (1 priority)
 1. Going through DK61 and DK62 (1 priority)
+1. Read up on creating a python package: https://packaging.python.org/tutorials/packaging-projects/
+1. Move standalone functions to abakit https://github.com/ActiveBrainAtlas2/abakit
 ## Django
 1. Study documentation and build your own standalone app that connects to active_atlas_development database. https://docs.djangoproject.com/en/3.2/intro/tutorial01/ (2 priority)
 1. Models and ORM (2 priority)
